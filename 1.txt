@@ -1,0 +1,40 @@
+Q1) Write a Program to print all Prime numbers in an array of 'n' elements. (use command line
+arguments)
+import java.util.Scanner;
+public class PrimeDemo
+{
+public static void main(String[] args)
+{
+
+int i,j,c=0,k=0,cnt=0;
+Scanner sc=new Scanner(System.in);
+System.out.println(&quot;Enter how many numbers numbers&quot;);
+int n=sc.nextInt();
+int a[]=new int[n];
+int b[]=new int[n];
+System.out.println(&quot;Enter Actual Number&quot;);
+for(i=0; i&lt;n; i++)
+{
+a[i]=sc.nextInt();
+
+}
+System.out.println(&quot;\nPrime Numbers&quot;);
+for(i=0; i&lt;n; i++)
+{
+c=0;
+for(j=2;j&lt;a[i];j++)
+{
+if(a[i]%j==0)
+{
+c++;
+}
+}
+if(c==0)
+{
+System.out.print(a[i]+&quot; &quot;);
+}
+}
+
+}
+
+}
